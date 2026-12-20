@@ -3,7 +3,7 @@ layout: page
 ogimage: /assets/images/2rd_ogm.png
 avatar: /assets/images/avatar.png
 title: Blog
-permalink: /blog/
+permalink: /
 ---
 
 <div class="post-list">
