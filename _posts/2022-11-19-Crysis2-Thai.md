@@ -21,14 +21,11 @@ tags: [Crysis 2 Remastered, Mods, Guide]
 
 ---
 
-## ⬇️ ดาวน์โหลด
+## 🔽 ดาวน์โหลด
 <div class="dl-box">
   <div>
-    <span style="color:#a1a1aa;">🔗 ลิงก์:</span>
-    <a href="https://go.2rd.top/C2R" class="dl-link" target="_blank">go.2rd.top/C2R</a>
-  </div>
-  <div class="dl-stats">
-    📊 <span id="count-C2R" class="dl-stats-num">0</span> ครั้ง
+    <span style="color:#a1a1aa;">🔗 ดาวน์โหลดได้ที่หน้าหลัก:</span>
+    <a href="https://2rd.top" class="dl-link" target="_blank" rel="noopener">2rd.top</a>
   </div>
 </div>
 
